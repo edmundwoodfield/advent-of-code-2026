@@ -1,0 +1,6 @@
+[project]
+name = "advent-of-code-2026"
+version = "2026.0.0"
+
+[dependency-groups]
+dev = ["pytest"]

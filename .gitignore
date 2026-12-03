@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Testing
+.pytest_cache/
+
+# Vscode
+.vscode/
+
+# Inputs
+/inputs/
+/tests/test_inputs/
