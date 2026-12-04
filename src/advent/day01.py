@@ -22,7 +22,7 @@ def part_two(input_path: Path) -> int:
 
 
 def main() -> None:
-    path = Path(__file__).parent.parent.parent/"inputs"/"input_1_1.txt"
+    path = Path(__file__).parent.parent.parent/"inputs"/"input_01.txt"
     result1 = part_one(path)
     result2 = part_two(path)
     print(f"Result 1: {result1}")
