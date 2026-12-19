@@ -3,12 +3,14 @@ from pathlib import Path
 import advent.day04
 
 
-TEST_PATH = Path(__file__).parent/"test_inputs"/"4.txt"
+
 
 
 def test_part_one() -> None:
-    assert advent.day04.part_one(TEST_PATH) == 16
+    test_path = Path(__file__).parent/"test_inputs"/"4_1.txt"
+    assert advent.day04.part_one(test_path) == 16
 
 
-# def test_part_two() -> None:
-#     assert advent.day04.part_two(input) == expected
+def test_part_two() -> None:
+    test_path = Path(__file__).parent/"test_inputs"/"4_2.txt"
+    assert advent.day04.part_two(test_path) == 16

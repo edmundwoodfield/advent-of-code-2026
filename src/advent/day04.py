@@ -17,7 +17,6 @@ def count_minimum_instructions(barcode: str) -> int:
     if len(indices_list) <= 1:
         return 1
     for i in range(2, len(barcode) + 1):
-        valid = True
         used_modulos: set[int] = set()
         for letter_indices in indices_list:
             modulos = {index % i for index in letter_indices}
@@ -30,7 +29,7 @@ def count_minimum_instructions(barcode: str) -> int:
 
 
 def part_two(input_path: Path) -> int:
-    return 0
+    return count_minimum_instructions(str.join("",advent.utils.parse_input(input_path)))
 
 
 def main() -> None:
